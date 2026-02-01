@@ -214,24 +214,33 @@ SizzlingHotProductsMVC/
 
 ### How to Run
 1. Clone your fork:
+   <pre>
    git clone git@github.com:LavanyaSK72/tht-sizzling-hot-products.git
    cd SizzlingHotProductsMVC
-2. Run the MVC application:
+   </pre>
+3. Run the MVC application:
+   <pre>
    dotnet run
-3. Open browser at:
+   </pre>
+5. Open browser at:
    http://localhost:5066
-4. You should see a table of Sizzling Hot Products by date.
+6. You should see a table of Sizzling Hot Products by date.
 
 
 ### Running Unit Tests
 1. Navigate to the tests folder:
+   <pre>
    cd SizzlingHotProductsMVC.Tests
-2. Run:
+   </pre>
+3. Run:
+   <pre>
    dotnet test
-3. All tests should pass.
+   </pre>
+5. All tests should pass.
 
-<pre>
+
 ### Expected Output
+<pre>
 Date / Period	                              Top Product
 19/07/2021	                      Ezy Storage 37L Flexi Laundry Basket - White
 20/07/2021	                      Ezy Storage 37L Flexi Laundry Basket - White
