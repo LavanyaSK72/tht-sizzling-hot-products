@@ -179,21 +179,26 @@ Based on the inputs in this repo and using the business rules in the README the 
 I implemented the solution using **ASP.NET Core MVC** with **C#**.
 
 ### Project Structure
+<pre>
 SizzlingHotProductsMVC/
 ├─ Controllers/
-│ └─ HomeController.cs # Handles requests and returns view
+│   └─ HomeController.cs        <!-- Handles requests and returns view -->
 ├─ Models/
-│ ├─ Order.cs
-│ ├─ OrderEntry.cs
-│ ├─ Product.cs
-│ └─ ProductSale.cs
+│   ├─ Order.cs
+│   ├─ OrderEntry.cs
+│   ├─ Product.cs
+│   └─ ProductSale.cs
 ├─ Services/
-│ └─ SizzlingHotService.cs # Business logic & calculation
+│   └─ SizzlingHotService.cs    <!-- Business logic & calculation -->
 ├─ Views/
-│ └─ SizzlingHot/Index.cshtml # Displays results in table
+│   └─ Home/
+│       └─ Index.cshtml         <!-- Displays results in table -->
 ├─ Input/
-│ ├─ orders.json
-│ └─ products.json
+│   ├─ orders.json
+│   └─ products.json
+├─ SizzlingHotProductsMVC.csproj
+└─ README.md
+</pre>
 
 
 ### Key Features
@@ -209,8 +214,7 @@ SizzlingHotProductsMVC/
 
 ### How to Run
 1. Clone your fork:
-   ```bash
-   git clone <your-fork-url>
+   git clone git@github.com:LavanyaSK72/tht-sizzling-hot-products.git
    cd SizzlingHotProductsMVC
 2. Run the MVC application:
    dotnet run
