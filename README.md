@@ -230,13 +230,14 @@ SizzlingHotProductsMVC/
    dotnet test
 3. All tests should pass.
 
-
+<pre>
 ### Expected Output
 Date / Period	                              Top Product
 19/07/2021	                      Ezy Storage 37L Flexi Laundry Basket - White
 20/07/2021	                      Ezy Storage 37L Flexi Laundry Basket - White
 21/07/2021	                      Arlec 160W Crystalline Solar Foldable Charging Kit
 19/07/2021 - 21/07/2021	          Ezy Storage 37L Flexi Laundry Basket - White
+</pre>
 
 
 ### Additional Notes
