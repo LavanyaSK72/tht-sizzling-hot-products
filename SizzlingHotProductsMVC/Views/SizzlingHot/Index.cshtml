@@ -1,0 +1,18 @@
+﻿@model Dictionary<string, string>
+
+<h2>Sizzling Hot Products</h2>
+
+<table border="1">
+    <tr>
+        <th>Date / Period</th>
+        <th>Top Product</th>
+    </tr>
+
+@foreach (var item in Model)
+{
+    <tr>
+    <td>@item.Key</td>
+    <td>@item.Value</td>
+    </tr>
+}
+</table>

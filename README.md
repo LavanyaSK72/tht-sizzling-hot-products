@@ -168,3 +168,78 @@ Based on the inputs in this repo and using the business rules in the README the 
 3. Considering other inputs and edge cases outside the supplied ones.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
+
+
+
+
+
+
+## My Implementation
+
+I implemented the solution using **ASP.NET Core MVC** with **C#**.
+
+### Project Structure
+SizzlingHotProductsMVC/
+├─ Controllers/
+│ └─ HomeController.cs # Handles requests and returns view
+├─ Models/
+│ ├─ Order.cs
+│ ├─ OrderEntry.cs
+│ ├─ Product.cs
+│ └─ ProductSale.cs
+├─ Services/
+│ └─ SizzlingHotService.cs # Business logic & calculation
+├─ Views/
+│ └─ SizzlingHot/Index.cshtml # Displays results in table
+├─ Input/
+│ ├─ orders.json
+│ └─ products.json
+
+
+### Key Features
+
+- **MVC Architecture**: Controllers handle requests, Services handle business logic, Views display results.  
+- **Custom Date Converter**: Handles `dd/MM/yyyy` format in JSON.  
+- **Unit Tests**: `SizzlingHotProductsMVC.Tests` ensures results match expected outputs.  
+- **Rules Handling**: 
+  - One sale per customer per product per day
+  - Cancelling orders decrements product sales
+  - Tie-breaker uses alphabetical order  
+
+
+### How to Run
+1. Clone your fork:
+   ```bash
+   git clone <your-fork-url>
+   cd SizzlingHotProductsMVC
+2. Run the MVC application:
+   dotnet run
+3. Open browser at:
+   http://localhost:5066
+4. You should see a table of Sizzling Hot Products by date.
+
+
+### Running Unit Tests
+1. Navigate to the tests folder:
+   cd SizzlingHotProductsMVC.Tests
+2. Run:
+   dotnet test
+3. All tests should pass.
+
+
+### Expected Output
+Date / Period	                              Top Product
+19/07/2021	                      Ezy Storage 37L Flexi Laundry Basket - White
+20/07/2021	                      Ezy Storage 37L Flexi Laundry Basket - White
+21/07/2021	                      Arlec 160W Crystalline Solar Foldable Charging Kit
+19/07/2021 - 21/07/2021	          Ezy Storage 37L Flexi Laundry Basket - White
+
+
+### Additional Notes
+The solution reads JSON data directly from the Input folder.
+The logic is fully testable and respects all business rules.
+Implemented with SOLID principles and readable code, suitable for expansion.
+
+
+### Author: Lavanya M
+Role: Junior .NET Developer
